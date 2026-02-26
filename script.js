@@ -406,7 +406,7 @@ const quizQuestions = [
     },
     {
         question: "Kapan anniversary mereka? 🎂",
-        options: ["17 Oktober 2025", "17 Februari 2025", "17 Maret 2025", "17 April 2025"],
+        options: ["17 Februari 2025", "17 Oktober 2025", "17 Maret 2025", "17 April 2025"],
         correct: 1
     },
 ];
