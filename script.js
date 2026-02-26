@@ -174,7 +174,7 @@ function typeText() {
 // ──────────────────────────────────────────────
 // ⏱️ COUNTDOWN TIMER
 // ──────────────────────────────────────────────
-const anniversaryDate = new Date('2024-02-14T00:00:00');
+const anniversaryDate = new Date('2025-10-17T00:00:00');
 
 function updateCountdown() {
     const now = new Date();
