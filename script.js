@@ -197,6 +197,84 @@ function updateCountdown() {
 }
 
 // ──────────────────────────────────────────────
+// 🎂 BIRTHDAY COUNTDOWN
+// ──────────────────────────────────────────────
+const birthdays = {
+    deandra: { month: 8, day: 4, year: 2005, name: 'Deandra' },   // 04 Agustus 2005
+    aisyah: { month: 10, day: 6, year: 2006, name: 'Aisyah' },   // 06 Oktober 2006
+};
+
+function getAge(birthYear, birthMonth, birthDay) {
+    const now = new Date();
+    let age = now.getFullYear() - birthYear;
+    const monthDiff = now.getMonth() + 1 - birthMonth;
+    if (monthDiff < 0 || (monthDiff === 0 && now.getDate() < birthDay)) {
+        age--;
+    }
+    return age;
+}
+
+function getNextBirthday(month, day) {
+    const now = new Date();
+    let nextBday = new Date(now.getFullYear(), month - 1, day, 0, 0, 0, 0);
+
+    // If birthday already passed this year, go to next year
+    if (now > nextBday) {
+        nextBday = new Date(now.getFullYear() + 1, month - 1, day, 0, 0, 0, 0);
+    }
+
+    return nextBday;
+}
+
+function isBirthdayToday(month, day) {
+    const now = new Date();
+    return now.getMonth() + 1 === month && now.getDate() === day;
+}
+
+let birthdayConfettiTriggered = { deandra: false, aisyah: false };
+
+function updateBirthdayCountdowns() {
+    for (const [key, bday] of Object.entries(birthdays)) {
+        const age = getAge(bday.year, bday.month, bday.day);
+        const nextBday = getNextBirthday(bday.month, bday.day);
+        const now = new Date();
+        const diff = nextBday - now;
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        const daysEl = document.getElementById(`${key}-days`);
+        const hoursEl = document.getElementById(`${key}-hours`);
+        const minutesEl = document.getElementById(`${key}-minutes`);
+        const secondsEl = document.getElementById(`${key}-seconds`);
+        const ageEl = document.getElementById(`${key}-age`);
+        const statusEl = document.getElementById(`${key}-status`);
+
+        if (daysEl) daysEl.textContent = days;
+        if (hoursEl) hoursEl.textContent = hours;
+        if (minutesEl) minutesEl.textContent = minutes;
+        if (secondsEl) secondsEl.textContent = seconds;
+        if (ageEl) ageEl.textContent = `🎈 Umur sekarang: ${age} tahun`;
+
+        if (isBirthdayToday(bday.month, bday.day)) {
+            if (statusEl) statusEl.textContent = `🎉🎂 SELAMAT ULANG TAHUN ${bday.name.toUpperCase()}! 🎂🎉`;
+            // Add birthday glow to the card
+            const card = statusEl?.closest('.birthday-card');
+            if (card) card.querySelector(':scope > div')?.classList.add('birthday-today');
+            // Trigger confetti once
+            if (!birthdayConfettiTriggered[key]) {
+                birthdayConfettiTriggered[key] = true;
+                triggerConfetti();
+            }
+        } else {
+            if (statusEl) statusEl.textContent = `🎁 ${days} hari lagi menuju ulang tahun!`;
+        }
+    }
+}
+
+// ──────────────────────────────────────────────
 // 📸 LIGHTBOX GALLERY
 // ──────────────────────────────────────────────
 const galleryItems = [
@@ -742,7 +820,11 @@ function startAnimations() {
     initHeartsCanvas();
     typeText();
     updateCountdown();
-    setInterval(updateCountdown, 1000);
+    updateBirthdayCountdowns();
+    setInterval(() => {
+        updateCountdown();
+        updateBirthdayCountdowns();
+    }, 1000);
     initScrollAnimations();
     initQuiz();
 }

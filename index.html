@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -45,16 +46,22 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="font-quicksand bg-cream text-gray-700 dark:bg-dark-bg dark:text-pink-pastel transition-colors duration-500 overflow-x-hidden">
+
+<body
+    class="font-quicksand bg-cream text-gray-700 dark:bg-dark-bg dark:text-pink-pastel transition-colors duration-500 overflow-x-hidden">
 
     <!-- ═══════════════════════════════════════════════ -->
     <!-- 🔒 PASSWORD GATE -->
     <!-- ═══════════════════════════════════════════════ -->
-    <div id="password-gate" class="fixed inset-0 z-[999] flex items-center justify-center bg-gradient-to-br from-pink-pastel via-soft-peach to-soft-purple">
-        <div class="text-center p-8 rounded-3xl bg-white/60 backdrop-blur-xl shadow-2xl max-w-sm mx-4 border border-white/40">
+    <div id="password-gate"
+        class="fixed inset-0 z-[999] flex items-center justify-center bg-gradient-to-br from-pink-pastel via-soft-peach to-soft-purple">
+        <div
+            class="text-center p-8 rounded-3xl bg-white/60 backdrop-blur-xl shadow-2xl max-w-sm mx-4 border border-white/40">
             <div class="text-6xl mb-4 animate-bounce-slow">💖</div>
             <h2 class="font-pacifico text-3xl text-pink-500 mb-2">Secret Page</h2>
             <p class="text-sm text-pink-400 mb-6 font-poppins">Masukkan password untuk buka 🔐</p>
@@ -65,7 +72,8 @@
                 class="mt-4 w-full py-3 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 text-white font-poppins font-semibold text-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all active:scale-95">
                 Buka 💕
             </button>
-            <p id="password-error" class="mt-3 text-red-400 text-sm hidden font-poppins">Password salah, coba lagi ya 🥺</p>
+            <p id="password-error" class="mt-3 text-red-400 text-sm hidden font-poppins">Password salah, coba lagi ya 🥺
+            </p>
             <p class="mt-4 text-xs text-pink-400/60">Hint: nama panggilan sayang 💭</p>
         </div>
     </div>
@@ -73,14 +81,28 @@
     <!-- ═══════════════════════════════════════════════ -->
     <!-- 🌙 DARK MODE + NAV -->
     <!-- ═══════════════════════════════════════════════ -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/70 dark:bg-dark-card/70 backdrop-blur-lg border-b border-pink-200/30 dark:border-purple-500/20">
+    <nav
+        class="fixed top-0 left-0 right-0 z-50 bg-white/70 dark:bg-dark-card/70 backdrop-blur-lg border-b border-pink-200/30 dark:border-purple-500/20">
         <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-            <a href="#hero" class="font-pacifico text-xl text-pink-500 dark:text-pink-300 hover:scale-105 transition-transform">D 🤍 A</a>
+            <a href="#hero"
+                class="font-pacifico text-xl text-pink-500 dark:text-pink-300 hover:scale-105 transition-transform">D 🤍
+                A</a>
             <div class="flex items-center gap-1 sm:gap-3">
-                <a href="#gallery" class="nav-link text-xs sm:text-sm font-poppins text-pink-500 dark:text-pink-300 hover:text-pink-700 transition-colors px-2 py-1">📸 Galeri</a>
-                <a href="#timeline" class="nav-link text-xs sm:text-sm font-poppins text-pink-500 dark:text-pink-300 hover:text-pink-700 transition-colors px-2 py-1">💌 Timeline</a>
-                <a href="#love-letter" class="nav-link text-xs sm:text-sm font-poppins text-pink-500 dark:text-pink-300 hover:text-pink-700 transition-colors px-2 py-1">💕 Surat</a>
-                <button id="dark-toggle" onclick="toggleDarkMode()" class="ml-2 p-2 rounded-full bg-pink-100 dark:bg-dark-accent hover:scale-110 transition-all" title="Toggle dark mode">
+                <a href="#birthday"
+                    class="nav-link text-xs sm:text-sm font-poppins text-pink-500 dark:text-pink-300 hover:text-pink-700 transition-colors px-2 py-1">🎂
+                    Ultah</a>
+                <a href="#gallery"
+                    class="nav-link text-xs sm:text-sm font-poppins text-pink-500 dark:text-pink-300 hover:text-pink-700 transition-colors px-2 py-1">📸
+                    Galeri</a>
+                <a href="#timeline"
+                    class="nav-link text-xs sm:text-sm font-poppins text-pink-500 dark:text-pink-300 hover:text-pink-700 transition-colors px-2 py-1">💌
+                    Timeline</a>
+                <a href="#love-letter"
+                    class="nav-link text-xs sm:text-sm font-poppins text-pink-500 dark:text-pink-300 hover:text-pink-700 transition-colors px-2 py-1">💕
+                    Surat</a>
+                <button id="dark-toggle" onclick="toggleDarkMode()"
+                    class="ml-2 p-2 rounded-full bg-pink-100 dark:bg-dark-accent hover:scale-110 transition-all"
+                    title="Toggle dark mode">
                     <span id="dark-icon">🌙</span>
                 </button>
             </div>
@@ -92,11 +114,13 @@
     <!-- ═══════════════════════════════════════════════ -->
     <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
         <!-- Gradient Background -->
-        <div class="absolute inset-0 bg-gradient-to-br from-pink-pastel via-soft-peach to-soft-purple dark:from-dark-bg dark:via-dark-card dark:to-dark-accent transition-colors duration-500"></div>
-        
+        <div
+            class="absolute inset-0 bg-gradient-to-br from-pink-pastel via-soft-peach to-soft-purple dark:from-dark-bg dark:via-dark-card dark:to-dark-accent transition-colors duration-500">
+        </div>
+
         <!-- Floating Hearts Canvas -->
         <canvas id="hearts-canvas" class="absolute inset-0 pointer-events-none"></canvas>
-        
+
         <!-- Decorative Elements -->
         <div class="absolute top-20 left-10 text-4xl animate-float opacity-50">🌸</div>
         <div class="absolute top-40 right-16 text-3xl animate-float opacity-50" style="animation-delay: 2s;">✨</div>
@@ -109,13 +133,16 @@
                 <div class="hero-photo-container">
                     <img src="img/andra.jpeg" alt="Deandra"
                         class="w-28 h-28 sm:w-36 sm:h-36 rounded-full object-cover border-4 border-white shadow-xl animate-bounce-slow ring-4 ring-pink-300/50">
-                    <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-white dark:bg-dark-card text-xs font-poppins font-semibold px-3 py-1 rounded-full shadow text-pink-500">Deandra</span>
+                    <span
+                        class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-white dark:bg-dark-card text-xs font-poppins font-semibold px-3 py-1 rounded-full shadow text-pink-500">Deandra</span>
                 </div>
                 <div class="text-4xl sm:text-5xl animate-pulse-heart">💖</div>
                 <div class="hero-photo-container">
                     <img src="img/aisyah.jpeg" alt="Aisyah"
-                        class="w-28 h-28 sm:w-36 sm:h-36 rounded-full object-cover border-4 border-white shadow-xl animate-bounce-slow ring-4 ring-purple-300/50" style="animation-delay: 0.5s;">
-                    <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-white dark:bg-dark-card text-xs font-poppins font-semibold px-3 py-1 rounded-full shadow text-purple-500">Aisyah</span>
+                        class="w-28 h-28 sm:w-36 sm:h-36 rounded-full object-cover border-4 border-white shadow-xl animate-bounce-slow ring-4 ring-purple-300/50"
+                        style="animation-delay: 0.5s;">
+                    <span
+                        class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-white dark:bg-dark-card text-xs font-poppins font-semibold px-3 py-1 rounded-full shadow text-purple-500">Aisyah</span>
                 </div>
             </div>
 
@@ -130,7 +157,8 @@
             </div>
 
             <!-- Anniversary Date -->
-            <div class="inline-flex items-center gap-2 bg-white/60 dark:bg-dark-card/60 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border border-pink-200/40 mb-6">
+            <div
+                class="inline-flex items-center gap-2 bg-white/60 dark:bg-dark-card/60 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border border-pink-200/40 mb-6">
                 <span class="text-xl">📅</span>
                 <span class="font-poppins font-semibold text-pink-600 dark:text-pink-300">17 Oktober 2025</span>
             </div>
@@ -138,19 +166,23 @@
             <!-- Countdown -->
             <div class="flex items-center justify-center gap-3 sm:gap-5 flex-wrap">
                 <div class="countdown-card">
-                    <span id="count-days" class="text-3xl sm:text-4xl font-bold text-pink-600 dark:text-pink-300 font-poppins">0</span>
+                    <span id="count-days"
+                        class="text-3xl sm:text-4xl font-bold text-pink-600 dark:text-pink-300 font-poppins">0</span>
                     <span class="text-xs text-pink-400 font-poppins">Hari</span>
                 </div>
                 <div class="countdown-card">
-                    <span id="count-hours" class="text-3xl sm:text-4xl font-bold text-purple-500 dark:text-purple-300 font-poppins">0</span>
+                    <span id="count-hours"
+                        class="text-3xl sm:text-4xl font-bold text-purple-500 dark:text-purple-300 font-poppins">0</span>
                     <span class="text-xs text-purple-400 font-poppins">Jam</span>
                 </div>
                 <div class="countdown-card">
-                    <span id="count-minutes" class="text-3xl sm:text-4xl font-bold text-pink-600 dark:text-pink-300 font-poppins">0</span>
+                    <span id="count-minutes"
+                        class="text-3xl sm:text-4xl font-bold text-pink-600 dark:text-pink-300 font-poppins">0</span>
                     <span class="text-xs text-pink-400 font-poppins">Menit</span>
                 </div>
                 <div class="countdown-card">
-                    <span id="count-seconds" class="text-3xl sm:text-4xl font-bold text-purple-500 dark:text-purple-300 font-poppins">0</span>
+                    <span id="count-seconds"
+                        class="text-3xl sm:text-4xl font-bold text-purple-500 dark:text-purple-300 font-poppins">0</span>
                     <span class="text-xs text-purple-400 font-poppins">Detik</span>
                 </div>
             </div>
@@ -164,81 +196,230 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════ -->
+    <!-- 🎂 BIRTHDAY COUNTDOWN SECTION -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <section id="birthday"
+        class="py-20 px-4 bg-gradient-to-b from-soft-peach/40 to-lavender/30 dark:from-dark-card/40 dark:to-dark-bg transition-colors duration-500">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-pacifico text-4xl text-center text-pink-500 dark:text-pink-300 mb-3">🎂 Ulang Tahun Kita
+            </h2>
+            <p class="text-center text-pink-400 dark:text-pink-300/60 font-poppins mb-12 text-sm">Hitung mundur ke hari
+                spesial kita 🎁✨</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Deandra Birthday Card -->
+                <div class="birthday-card scroll-animate group">
+                    <div
+                        class="bg-white/80 dark:bg-dark-card/80 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/40 dark:hover:shadow-purple-500/30 transition-all hover:-translate-y-2">
+                        <div class="text-center mb-4">
+                            <div class="inline-block relative">
+                                <img src="img/andra.jpeg" alt="Deandra"
+                                    class="w-24 h-24 rounded-full object-cover border-4 border-pink-300 shadow-lg ring-4 ring-pink-200/50 group-hover:ring-pink-300/70 transition-all">
+                                <span class="absolute -bottom-1 -right-1 text-2xl animate-bounce-slow">🎂</span>
+                            </div>
+                        </div>
+                        <h3 class="font-pacifico text-2xl text-pink-600 dark:text-pink-300 text-center mb-1">Deandra
+                        </h3>
+                        <p class="font-poppins text-sm text-pink-400 dark:text-pink-300/60 text-center mb-1">📅 04
+                            Agustus 2005</p>
+                        <p class="font-poppins text-xs text-purple-400 dark:text-purple-300/60 text-center mb-4"
+                            id="deandra-age"></p>
+
+                        <div
+                            class="bg-gradient-to-r from-pink-50 to-purple-50 dark:from-dark-accent/40 dark:to-dark-card/60 rounded-2xl p-4 mb-3">
+                            <p
+                                class="font-poppins text-xs text-pink-500 dark:text-pink-300/70 text-center mb-3 font-semibold">
+                                ⏰ Ulang Tahun Berikutnya</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <div class="bday-countdown-item">
+                                    <span id="deandra-days"
+                                        class="text-2xl font-bold text-pink-600 dark:text-pink-300 font-poppins">0</span>
+                                    <span class="text-[10px] text-pink-400 font-poppins">Hari</span>
+                                </div>
+                                <span class="text-pink-300 font-bold">:</span>
+                                <div class="bday-countdown-item">
+                                    <span id="deandra-hours"
+                                        class="text-2xl font-bold text-purple-500 dark:text-purple-300 font-poppins">0</span>
+                                    <span class="text-[10px] text-purple-400 font-poppins">Jam</span>
+                                </div>
+                                <span class="text-pink-300 font-bold">:</span>
+                                <div class="bday-countdown-item">
+                                    <span id="deandra-minutes"
+                                        class="text-2xl font-bold text-pink-600 dark:text-pink-300 font-poppins">0</span>
+                                    <span class="text-[10px] text-pink-400 font-poppins">Menit</span>
+                                </div>
+                                <span class="text-pink-300 font-bold">:</span>
+                                <div class="bday-countdown-item">
+                                    <span id="deandra-seconds"
+                                        class="text-2xl font-bold text-purple-500 dark:text-purple-300 font-poppins">0</span>
+                                    <span class="text-[10px] text-purple-400 font-poppins">Detik</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-center text-xs text-pink-400/60 dark:text-pink-300/40 font-poppins"
+                            id="deandra-status">🎉 Menghitung...</p>
+                    </div>
+                </div>
+
+                <!-- Aisyah Birthday Card -->
+                <div class="birthday-card scroll-animate group" style="transition-delay: 0.2s;">
+                    <div
+                        class="bg-white/80 dark:bg-dark-card/80 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl border border-purple-200/30 dark:border-pink-500/20 hover:shadow-purple-300/40 dark:hover:shadow-pink-500/30 transition-all hover:-translate-y-2">
+                        <div class="text-center mb-4">
+                            <div class="inline-block relative">
+                                <img src="img/aisyah.jpeg" alt="Aisyah"
+                                    class="w-24 h-24 rounded-full object-cover border-4 border-purple-300 shadow-lg ring-4 ring-purple-200/50 group-hover:ring-purple-300/70 transition-all">
+                                <span class="absolute -bottom-1 -right-1 text-2xl animate-bounce-slow"
+                                    style="animation-delay: 0.5s;">🎁</span>
+                            </div>
+                        </div>
+                        <h3 class="font-pacifico text-2xl text-purple-600 dark:text-purple-300 text-center mb-1">Aisyah
+                        </h3>
+                        <p class="font-poppins text-sm text-purple-400 dark:text-purple-300/60 text-center mb-1">📅 06
+                            Oktober 2006</p>
+                        <p class="font-poppins text-xs text-pink-400 dark:text-pink-300/60 text-center mb-4"
+                            id="aisyah-age"></p>
+
+                        <div
+                            class="bg-gradient-to-r from-purple-50 to-pink-50 dark:from-dark-accent/40 dark:to-dark-card/60 rounded-2xl p-4 mb-3">
+                            <p
+                                class="font-poppins text-xs text-purple-500 dark:text-purple-300/70 text-center mb-3 font-semibold">
+                                ⏰ Ulang Tahun Berikutnya</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <div class="bday-countdown-item">
+                                    <span id="aisyah-days"
+                                        class="text-2xl font-bold text-purple-600 dark:text-purple-300 font-poppins">0</span>
+                                    <span class="text-[10px] text-purple-400 font-poppins">Hari</span>
+                                </div>
+                                <span class="text-purple-300 font-bold">:</span>
+                                <div class="bday-countdown-item">
+                                    <span id="aisyah-hours"
+                                        class="text-2xl font-bold text-pink-500 dark:text-pink-300 font-poppins">0</span>
+                                    <span class="text-[10px] text-pink-400 font-poppins">Jam</span>
+                                </div>
+                                <span class="text-purple-300 font-bold">:</span>
+                                <div class="bday-countdown-item">
+                                    <span id="aisyah-minutes"
+                                        class="text-2xl font-bold text-purple-600 dark:text-purple-300 font-poppins">0</span>
+                                    <span class="text-[10px] text-purple-400 font-poppins">Menit</span>
+                                </div>
+                                <span class="text-purple-300 font-bold">:</span>
+                                <div class="bday-countdown-item">
+                                    <span id="aisyah-seconds"
+                                        class="text-2xl font-bold text-pink-500 dark:text-pink-300 font-poppins">0</span>
+                                    <span class="text-[10px] text-pink-400 font-poppins">Detik</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-center text-xs text-purple-400/60 dark:text-purple-300/40 font-poppins"
+                            id="aisyah-status">🎉 Menghitung...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════ -->
     <!-- 🧁 GALLERY SECTION -->
     <!-- ═══════════════════════════════════════════════ -->
     <section id="gallery" class="py-20 px-4 bg-white/50 dark:bg-dark-card/30 transition-colors duration-500">
         <div class="max-w-6xl mx-auto">
             <h2 class="font-pacifico text-4xl text-center text-pink-500 dark:text-pink-300 mb-3">📸 Galeri Kita</h2>
-            <p class="text-center text-pink-400 dark:text-pink-300/60 font-poppins mb-12 text-sm">Momen-momen terindah bersama 🧁</p>
-            
+            <p class="text-center text-pink-400 dark:text-pink-300/60 font-poppins mb-12 text-sm">Momen-momen terindah
+                bersama 🧁</p>
+
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Photo 1 -->
                 <div class="gallery-item scroll-animate" data-index="0" onclick="openLightbox(0)">
                     <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
-                        <img src="img/first_date.jpeg" alt="First Date" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-pink-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <img src="img/first_date.jpeg" alt="First Date"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-pink-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
                         <span class="gallery-label bg-pink-400">💌 First Date</span>
-                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                             <span class="text-white text-4xl">🔍</span>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Photo 2 -->
                 <div class="gallery-item scroll-animate" data-index="1" onclick="openLightbox(1)">
                     <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
-                        <img src="img/first_trip.jpeg" alt="First Trip" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-purple-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <img src="img/first_trip.jpeg" alt="First Trip"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-purple-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
                         <span class="gallery-label bg-purple-400">🎡 First Trip</span>
-                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                             <span class="text-white text-4xl">🔍</span>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Photo 3 -->
                 <div class="gallery-item scroll-animate" data-index="2" onclick="openLightbox(2)">
                     <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
-                        <img src="img/couple_hero.jpeg" alt="Birthday" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-pink-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <img src="img/couple_hero.jpeg" alt="Birthday"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-pink-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
                         <span class="gallery-label bg-pink-400">🎂 Birthday</span>
-                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                             <span class="text-white text-4xl">🔍</span>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Photo 4 -->
                 <div class="gallery-item scroll-animate" data-index="3" onclick="openLightbox(3)">
                     <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
-                        <img src="img/random_moment.jpeg" alt="Random Moment" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-purple-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <img src="img/random_moment.jpeg" alt="Random Moment"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-purple-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
                         <span class="gallery-label bg-purple-400">🥺 Random Moment</span>
-                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                             <span class="text-white text-4xl">🔍</span>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Photo 5 -->
                 <div class="gallery-item scroll-animate" data-index="4" onclick="openLightbox(4)">
                     <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
-                        <img src="img/first_trip2.jpeg" alt="Jalan-jalan" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-pink-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <img src="img/first_trip2.jpeg" alt="Jalan-jalan"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-pink-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
                         <span class="gallery-label bg-pink-400">🏖️ Jalan-jalan</span>
-                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                             <span class="text-white text-4xl">🔍</span>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Photo 6 -->
                 <div class="gallery-item scroll-animate" data-index="5" onclick="openLightbox(5)">
                     <div class="relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
-                        <img src="img/first_date.jpeg" alt="Quality Time" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-purple-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <img src="img/first_date.jpeg" alt="Quality Time"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-purple-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
                         <span class="gallery-label bg-purple-400">☕ Quality Time</span>
-                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                             <span class="text-white text-4xl">🔍</span>
                         </div>
                     </div>
@@ -248,92 +429,112 @@
     </section>
 
     <!-- LIGHTBOX -->
-    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/80 backdrop-blur-lg hidden items-center justify-center" onclick="closeLightbox(event)">
-        <button onclick="prevPhoto()" class="absolute left-4 top-1/2 -translate-y-1/2 text-white text-4xl bg-pink-500/50 hover:bg-pink-500/80 w-14 h-14 rounded-full flex items-center justify-center transition-all z-10 backdrop-blur-md">‹</button>
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/80 backdrop-blur-lg hidden items-center justify-center"
+        onclick="closeLightbox(event)">
+        <button onclick="prevPhoto()"
+            class="absolute left-4 top-1/2 -translate-y-1/2 text-white text-4xl bg-pink-500/50 hover:bg-pink-500/80 w-14 h-14 rounded-full flex items-center justify-center transition-all z-10 backdrop-blur-md">‹</button>
         <div class="max-w-3xl max-h-[80vh] mx-16 relative" id="lightbox-content">
             <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[80vh] rounded-2xl shadow-2xl object-contain">
             <p id="lightbox-caption" class="text-center text-white font-poppins mt-4 text-lg"></p>
         </div>
-        <button onclick="nextPhoto()" class="absolute right-4 top-1/2 -translate-y-1/2 text-white text-4xl bg-pink-500/50 hover:bg-pink-500/80 w-14 h-14 rounded-full flex items-center justify-center transition-all z-10 backdrop-blur-md">›</button>
-        <button onclick="closeLightboxForce()" class="absolute top-6 right-6 text-white text-3xl bg-pink-500/50 hover:bg-pink-500/80 w-12 h-12 rounded-full flex items-center justify-center transition-all backdrop-blur-md">✕</button>
+        <button onclick="nextPhoto()"
+            class="absolute right-4 top-1/2 -translate-y-1/2 text-white text-4xl bg-pink-500/50 hover:bg-pink-500/80 w-14 h-14 rounded-full flex items-center justify-center transition-all z-10 backdrop-blur-md">›</button>
+        <button onclick="closeLightboxForce()"
+            class="absolute top-6 right-6 text-white text-3xl bg-pink-500/50 hover:bg-pink-500/80 w-12 h-12 rounded-full flex items-center justify-center transition-all backdrop-blur-md">✕</button>
     </div>
 
     <!-- ═══════════════════════════════════════════════ -->
     <!-- 💌 TIMELINE SECTION -->
     <!-- ═══════════════════════════════════════════════ -->
-    <section id="timeline" class="py-20 px-4 bg-gradient-to-b from-lavender/30 to-cream dark:from-dark-bg dark:to-dark-card/50 transition-colors duration-500">
+    <section id="timeline"
+        class="py-20 px-4 bg-gradient-to-b from-lavender/30 to-cream dark:from-dark-bg dark:to-dark-card/50 transition-colors duration-500">
         <div class="max-w-4xl mx-auto">
             <h2 class="font-pacifico text-4xl text-center text-pink-500 dark:text-pink-300 mb-3">💌 Timeline Cinta</h2>
-            <p class="text-center text-pink-400 dark:text-pink-300/60 font-poppins mb-16 text-sm">Perjalanan kisah cinta kita ✨</p>
-            
+            <p class="text-center text-pink-400 dark:text-pink-300/60 font-poppins mb-16 text-sm">Perjalanan kisah cinta
+                kita ✨</p>
+
             <div class="relative">
                 <!-- Timeline Line -->
-                <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-pink-300 via-purple-300 to-pink-300 dark:from-pink-500/30 dark:via-purple-500/30 dark:to-pink-500/30 rounded-full"></div>
-                
+                <div
+                    class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-pink-300 via-purple-300 to-pink-300 dark:from-pink-500/30 dark:via-purple-500/30 dark:to-pink-500/30 rounded-full">
+                </div>
+
                 <!-- Timeline Item 1 -->
                 <div class="timeline-item scroll-animate-left mb-12 flex items-center">
                     <div class="w-1/2 pr-8 text-right">
-                        <div class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
+                        <div
+                            class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
                             <span class="text-3xl mb-2 inline-block group-hover:animate-wiggle">📱</span>
                             <h3 class="font-poppins font-bold text-pink-600 dark:text-pink-300 text-lg">First Chat</h3>
                             <p class="text-sm text-gray-500 dark:text-pink-300/50 mt-1">Agustus 2025</p>
-                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Pertama kali chat, di dalam game bernama roblox 🥺</p>
+                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Pertama kali chat, di dalam game
+                                bernama roblox 🥺</p>
                         </div>
                     </div>
                     <div class="timeline-dot"></div>
                     <div class="w-1/2"></div>
                 </div>
-                
+
                 <!-- Timeline Item 2 -->
                 <div class="timeline-item scroll-animate-right mb-12 flex items-center">
                     <div class="w-1/2"></div>
                     <div class="timeline-dot"></div>
                     <div class="w-1/2 pl-8">
-                        <div class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
+                        <div
+                            class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
                             <span class="text-3xl mb-2 inline-block group-hover:animate-wiggle">☕</span>
-                            <h3 class="font-poppins font-bold text-purple-600 dark:text-purple-300 text-lg">First Date</h3>
+                            <h3 class="font-poppins font-bold text-purple-600 dark:text-purple-300 text-lg">First Date
+                            </h3>
                             <p class="text-sm text-gray-500 dark:text-pink-300/50 mt-1">Oktober 2025</p>
-                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Ketemuan di depan indomaret, senyumnya bikin jatuh hati ☕💕</p>
+                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Ketemuan di depan indomaret,
+                                senyumnya bikin jatuh hati ☕💕</p>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Timeline Item 3 -->
                 <div class="timeline-item scroll-animate-left mb-12 flex items-center">
                     <div class="w-1/2 pr-8 text-right">
-                        <div class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
+                        <div
+                            class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
                             <span class="text-3xl mb-2 inline-block group-hover:animate-wiggle">🎡</span>
                             <h3 class="font-poppins font-bold text-pink-600 dark:text-pink-300 text-lg">First Trip</h3>
                             <p class="text-sm text-gray-500 dark:text-pink-300/50 mt-1">Desember 2025</p>
-                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Jalan-jalan pertama, seru banget bareng kamu! 🎢</p>
+                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Jalan-jalan pertama, seru banget
+                                bareng kamu! 🎢</p>
                         </div>
                     </div>
                     <div class="timeline-dot"></div>
                     <div class="w-1/2"></div>
                 </div>
-                
+
                 <!-- Timeline Item 4 -->
                 <div class="timeline-item scroll-animate-right mb-12 flex items-center">
                     <div class="w-1/2"></div>
                     <div class="timeline-dot"></div>
                     <div class="w-1/2 pl-8">
-                        <div class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
+                        <div
+                            class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
                             <span class="text-3xl mb-2 inline-block group-hover:animate-wiggle">💖</span>
-                            <h3 class="font-poppins font-bold text-purple-600 dark:text-purple-300 text-lg">First "I Love You"</h3>
+                            <h3 class="font-poppins font-bold text-purple-600 dark:text-purple-300 text-lg">First "I
+                                Love You"</h3>
                             <p class="text-sm text-gray-500 dark:text-pink-300/50 mt-1">Desember 2025</p>
-                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Kata paling indah yang pernah terucap 🥺💗</p>
+                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Kata paling indah yang pernah
+                                terucap 🥺💗</p>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Timeline Item 5 -->
                 <div class="timeline-item scroll-animate-left mb-12 flex items-center">
                     <div class="w-1/2 pr-8 text-right">
-                        <div class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
+                        <div
+                            class="timeline-card bg-white/80 dark:bg-dark-card/80 p-6 rounded-2xl shadow-lg backdrop-blur-md border border-pink-200/30 dark:border-purple-500/20 hover:shadow-pink-300/30 dark:hover:shadow-purple-500/20 transition-all hover:-translate-y-1 group">
                             <span class="text-3xl mb-2 inline-block group-hover:animate-wiggle">🎂</span>
                             <h3 class="font-poppins font-bold text-pink-600 dark:text-pink-300 text-lg">Anniversary</h3>
                             <p class="text-sm text-gray-500 dark:text-pink-300/50 mt-1">Februari 2025</p>
-                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Setahun penuh cinta, semoga selamanya! 🎉💍</p>
+                            <p class="text-sm text-gray-600 dark:text-pink-300/70 mt-2">Setahun penuh cinta, semoga
+                                selamanya! 🎉💍</p>
                         </div>
                     </div>
                     <div class="timeline-dot"></div>
@@ -346,16 +547,19 @@
     <!-- ═══════════════════════════════════════════════ -->
     <!-- 💕 LOVE LETTER SECTION -->
     <!-- ═══════════════════════════════════════════════ -->
-    <section id="love-letter" class="py-20 px-4 bg-gradient-to-b from-cream to-pink-pastel/50 dark:from-dark-card/50 dark:to-dark-bg transition-colors duration-500">
+    <section id="love-letter"
+        class="py-20 px-4 bg-gradient-to-b from-cream to-pink-pastel/50 dark:from-dark-card/50 dark:to-dark-bg transition-colors duration-500">
         <div class="max-w-2xl mx-auto text-center">
             <h2 class="font-pacifico text-4xl text-pink-500 dark:text-pink-300 mb-3">💕 Love Letter</h2>
-            <p class="text-pink-400 dark:text-pink-300/60 font-poppins mb-12 text-sm">Klik amplop untuk baca surat cinta 🥺</p>
-            
+            <p class="text-pink-400 dark:text-pink-300/60 font-poppins mb-12 text-sm">Klik amplop untuk baca surat cinta
+                🥺</p>
+
             <div class="relative mx-auto w-72 sm:w-80 cursor-pointer" id="envelope-wrapper" onclick="openEnvelope()">
                 <!-- Envelope -->
                 <div id="envelope" class="relative">
                     <!-- Envelope body -->
-                    <div class="envelope-body bg-gradient-to-b from-pink-300 to-pink-400 dark:from-pink-500 dark:to-pink-600 w-full h-48 rounded-b-2xl shadow-xl relative overflow-hidden">
+                    <div
+                        class="envelope-body bg-gradient-to-b from-pink-300 to-pink-400 dark:from-pink-500 dark:to-pink-600 w-full h-48 rounded-b-2xl shadow-xl relative overflow-hidden">
                         <div class="absolute inset-0 flex items-center justify-center">
                             <span class="text-6xl" id="envelope-heart">💌</span>
                         </div>
@@ -364,26 +568,33 @@
                     </div>
                     <!-- Envelope flap -->
                     <div id="envelope-flap" class="envelope-flap absolute -top-0 left-0 right-0">
-                        <div class="w-0 h-0 border-l-[160px] border-r-[160px] border-t-[100px] border-l-transparent border-r-transparent border-t-pink-400 dark:border-t-pink-600 mx-auto drop-shadow-md" style="border-l-width: calc(50%); border-r-width: calc(50%);"></div>
+                        <div class="w-0 h-0 border-l-[160px] border-r-[160px] border-t-[100px] border-l-transparent border-r-transparent border-t-pink-400 dark:border-t-pink-600 mx-auto drop-shadow-md"
+                            style="border-l-width: calc(50%); border-r-width: calc(50%);"></div>
                     </div>
                     <!-- Click hint -->
-                    <div id="envelope-hint" class="absolute -bottom-8 left-1/2 -translate-x-1/2 text-pink-400 text-sm font-poppins animate-bounce">
+                    <div id="envelope-hint"
+                        class="absolute -bottom-8 left-1/2 -translate-x-1/2 text-pink-400 text-sm font-poppins animate-bounce">
                         Tap untuk buka 💕
                     </div>
                 </div>
-                
+
                 <!-- Letter (hidden initially) -->
-                <div id="letter" class="hidden absolute -top-4 left-1/2 -translate-x-1/2 w-[90%] bg-white dark:bg-dark-card rounded-2xl shadow-2xl p-6 sm:p-8 border border-pink-200/40 dark:border-purple-500/20 z-10">
+                <div id="letter"
+                    class="hidden absolute -top-4 left-1/2 -translate-x-1/2 w-[90%] bg-white dark:bg-dark-card rounded-2xl shadow-2xl p-6 sm:p-8 border border-pink-200/40 dark:border-purple-500/20 z-10">
                     <div class="text-left">
                         <p class="font-pacifico text-pink-500 dark:text-pink-300 text-xl mb-4">Dear Sayang,</p>
-                        <div id="letter-lines" class="space-y-3 font-poppins text-sm text-gray-600 dark:text-pink-300/70 leading-relaxed">
+                        <div id="letter-lines"
+                            class="space-y-3 font-poppins text-sm text-gray-600 dark:text-pink-300/70 leading-relaxed">
                             <!-- Lines will appear one by one -->
                         </div>
-                        <p class="font-pacifico text-pink-500 dark:text-pink-300 text-lg mt-6 text-right hidden" id="letter-signature">
+                        <p class="font-pacifico text-pink-500 dark:text-pink-300 text-lg mt-6 text-right hidden"
+                            id="letter-signature">
                             With Love, Deandra 💖
                         </p>
                     </div>
-                    <button onclick="closeEnvelope(event)" class="mt-6 px-6 py-2 rounded-full bg-pink-400 text-white font-poppins text-sm hover:bg-pink-500 transition-all hidden" id="close-letter-btn">
+                    <button onclick="closeEnvelope(event)"
+                        class="mt-6 px-6 py-2 rounded-full bg-pink-400 text-white font-poppins text-sm hover:bg-pink-500 transition-all hidden"
+                        id="close-letter-btn">
                         Tutup 🥺
                     </button>
                 </div>
@@ -397,17 +608,24 @@
     <section id="quiz" class="py-20 px-4 bg-white/50 dark:bg-dark-card/30 transition-colors duration-500">
         <div class="max-w-2xl mx-auto text-center">
             <h2 class="font-pacifico text-4xl text-pink-500 dark:text-pink-300 mb-3">🎮 Quiz Couple</h2>
-            <p class="text-pink-400 dark:text-pink-300/60 font-poppins mb-8 text-sm">Seberapa kenal kamu sama kita? 🧸</p>
-            
-            <div id="quiz-container" class="bg-white/80 dark:bg-dark-card/80 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl border border-pink-200/30 dark:border-purple-500/20">
+            <p class="text-pink-400 dark:text-pink-300/60 font-poppins mb-8 text-sm">Seberapa kenal kamu sama kita? 🧸
+            </p>
+
+            <div id="quiz-container"
+                class="bg-white/80 dark:bg-dark-card/80 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl border border-pink-200/30 dark:border-purple-500/20">
                 <div id="quiz-question" class="font-poppins text-lg text-gray-700 dark:text-pink-300 mb-6"></div>
                 <div id="quiz-options" class="space-y-3"></div>
                 <div id="quiz-result" class="hidden mt-6 p-4 rounded-2xl font-poppins text-center"></div>
-                <div id="quiz-score" class="hidden mt-4 font-poppins text-pink-500 dark:text-pink-300 text-lg font-bold"></div>
-                <button id="quiz-next" class="hidden mt-4 px-6 py-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 text-white font-poppins font-semibold hover:scale-105 transition-all" onclick="nextQuestion()">
+                <div id="quiz-score"
+                    class="hidden mt-4 font-poppins text-pink-500 dark:text-pink-300 text-lg font-bold"></div>
+                <button id="quiz-next"
+                    class="hidden mt-4 px-6 py-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 text-white font-poppins font-semibold hover:scale-105 transition-all"
+                    onclick="nextQuestion()">
                     Selanjutnya ➡️
                 </button>
-                <button id="quiz-restart" class="hidden mt-4 px-6 py-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 text-white font-poppins font-semibold hover:scale-105 transition-all" onclick="restartQuiz()">
+                <button id="quiz-restart"
+                    class="hidden mt-4 px-6 py-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 text-white font-poppins font-semibold hover:scale-105 transition-all"
+                    onclick="restartQuiz()">
                     Main Lagi 🔄
                 </button>
             </div>
@@ -417,19 +635,23 @@
     <!-- ═══════════════════════════════════════════════ -->
     <!-- 💭 MESSAGE FORM -->
     <!-- ═══════════════════════════════════════════════ -->
-    <section id="message" class="py-20 px-4 bg-gradient-to-b from-lavender/30 to-pink-pastel/30 dark:from-dark-bg dark:to-dark-card/50 transition-colors duration-500">
+    <section id="message"
+        class="py-20 px-4 bg-gradient-to-b from-lavender/30 to-pink-pastel/30 dark:from-dark-bg dark:to-dark-card/50 transition-colors duration-500">
         <div class="max-w-lg mx-auto text-center">
             <h2 class="font-pacifico text-4xl text-pink-500 dark:text-pink-300 mb-3">💭 Kirim Pesan</h2>
-            <p class="text-pink-400 dark:text-pink-300/60 font-poppins mb-8 text-sm">Tulis pesan manis buat pasangan 💕</p>
-            
-            <div class="bg-white/80 dark:bg-dark-card/80 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl border border-pink-200/30 dark:border-purple-500/20">
+            <p class="text-pink-400 dark:text-pink-300/60 font-poppins mb-8 text-sm">Tulis pesan manis buat pasangan 💕
+            </p>
+
+            <div
+                class="bg-white/80 dark:bg-dark-card/80 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl border border-pink-200/30 dark:border-purple-500/20">
                 <textarea id="message-input" rows="4" placeholder="Tulis sesuatu yang manis... 🥺💕"
                     class="w-full p-4 rounded-2xl border-2 border-pink-200 dark:border-purple-500/30 focus:border-pink-400 dark:focus:border-purple-400 focus:outline-none bg-white/50 dark:bg-dark-accent/50 font-poppins text-sm placeholder-pink-300 resize-none transition-all"></textarea>
                 <button onclick="sendMessage()"
                     class="mt-4 w-full py-3 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 text-white font-poppins font-semibold text-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all active:scale-95">
                     Kirim 💌
                 </button>
-                <div id="message-success" class="hidden mt-4 p-3 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-300 rounded-xl font-poppins text-sm">
+                <div id="message-success"
+                    class="hidden mt-4 p-3 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-300 rounded-xl font-poppins text-sm">
                     Pesan terkirim! 💖
                 </div>
             </div>
@@ -443,7 +665,9 @@
         <button onclick="triggerConfetti()"
             class="group relative px-8 py-4 rounded-full bg-gradient-to-r from-pink-400 via-purple-400 to-pink-400 text-white font-poppins font-bold text-lg shadow-xl hover:shadow-2xl hover:scale-110 transition-all active:scale-95 animate-glow">
             <span class="relative z-10">🎁 Klik untuk Kejutan!</span>
-            <div class="absolute inset-0 rounded-full bg-gradient-to-r from-pink-400 via-purple-400 to-pink-400 blur-lg opacity-50 group-hover:opacity-80 transition-opacity"></div>
+            <div
+                class="absolute inset-0 rounded-full bg-gradient-to-r from-pink-400 via-purple-400 to-pink-400 blur-lg opacity-50 group-hover:opacity-80 transition-opacity">
+            </div>
         </button>
         <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-[200]"></canvas>
     </section>
@@ -451,7 +675,8 @@
     <!-- ═══════════════════════════════════════════════ -->
     <!-- FOOTER -->
     <!-- ═══════════════════════════════════════════════ -->
-    <footer class="py-8 text-center bg-gradient-to-r from-pink-pastel via-soft-peach to-soft-purple dark:from-dark-card dark:via-dark-bg dark:to-dark-card transition-colors duration-500">
+    <footer
+        class="py-8 text-center bg-gradient-to-r from-pink-pastel via-soft-peach to-soft-purple dark:from-dark-card dark:via-dark-bg dark:to-dark-card transition-colors duration-500">
         <p class="font-pacifico text-2xl text-pink-500 dark:text-pink-300 mb-2">Deandra 🤍 Aisyah</p>
         <p class="font-poppins text-sm text-pink-400 dark:text-pink-300/50">Made with 💖 untuk cinta kita</p>
         <div class="mt-4 flex items-center justify-center gap-2 text-2xl">
@@ -465,7 +690,8 @@
     <!-- 🎵 MINI MUSIC PLAYER -->
     <!-- ═══════════════════════════════════════════════ -->
     <div id="music-player" class="fixed bottom-6 right-6 z-50">
-        <div class="music-player-card bg-white/60 dark:bg-dark-card/60 backdrop-blur-xl rounded-2xl shadow-2xl border border-pink-200/40 dark:border-purple-500/20 p-4 flex items-center gap-3 min-w-[200px]">
+        <div
+            class="music-player-card bg-white/60 dark:bg-dark-card/60 backdrop-blur-xl rounded-2xl shadow-2xl border border-pink-200/40 dark:border-purple-500/20 p-4 flex items-center gap-3 min-w-[200px]">
             <button onclick="toggleMusic()" id="music-btn"
                 class="w-12 h-12 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 flex items-center justify-center text-white text-xl shadow-lg hover:scale-110 transition-all active:scale-95">
                 ▶️
@@ -480,4 +706,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
