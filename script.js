@@ -707,7 +707,196 @@ function createConfettiPiece(colors, shapes) {
 }
 
 // ──────────────────────────────────────────────
-// 🎵 MINI MUSIC PLAYER
+// � SURPRISE MODAL
+// ──────────────────────────────────────────────
+const surpriseData = [
+    {
+        category: 'Kata Manis',
+        icon: '💕',
+        badge: 'bg-pink-100 dark:bg-pink-900/30 text-pink-500 dark:text-pink-300',
+        messages: [
+            "Deandra mau bilang ke Aisyah:\n\"Kamu tau nggak kenapa aku suka hujan? Karena tiap tetes airnya ngeingatin aku sama kamu... BASAH KUYUP gara-gara kebanyakan mikirin kamu 😭💕\"",
+            "Aisyah ke Deandra:\n\"Kamu itu kayak WiFi ya, soalnya kalau nggak ada kamu... hidupku disconnect 📵💔\nTapi kalau ada kamu, sinyal cintaku full bar! 📶💗\"",
+            "\"Kalau cinta kita dijadiin lagu, judulnya:\n'Bucin Level 999 - Deandra ft. Aisyah'\nGenre: Pop Romantis Receh 🎵😂💖\"",
+            "Deandra ke Aisyah:\n\"Sayangku, kamu itu kayak charger HP... tanpa kamu aku lowbat, hidup terasa hambar 🔋\nTapi sama kamu, aku selalu full power! ⚡💖\"",
+            "\"Fun fact: Setiap kali Deandra liat Aisyah senyum, ada 1000 kupu-kupu party di perutnya 🦋🎉\n...dan Aisyah cuma bilang 'Kamu aneh deh' 😂💕\"",
+            "\"Cinta Deandra & Aisyah itu kayak Indomie...\nSederhana, tapi bikin nagih dan nggak bisa hidup tanpanya! 🍜💖\"",
+            "\"Kalau jarak mengukur cinta, Deandra rela jalan dari Sabang sampai Merauke...\nbuat beliin Aisyah boba kesukaan dia 🧋💕😂\"",
+        ],
+        reactions: ['🥺💖', '😂💕', '🤭💗', '😍💝']
+    },
+    {
+        category: 'Tantangan Couple',
+        icon: '🎯',
+        badge: 'bg-purple-100 dark:bg-purple-900/30 text-purple-500 dark:text-purple-300',
+        messages: [
+            "🎯 TANTANGAN!\nSaling kirim voice note bilang 'Aku sayang kamu' pake suara paling IMUT yang bisa kalian keluarkan! 🥺\n\nYang kalah harus traktir boba! 🧋",
+            "🎯 TANTANGAN!\nDeandra harus bilang 3 hal yang paling disuka dari Aisyah...\nTANPA KETAWA! 😤\n\n(Spoiler: pasti gagal di detik pertama 😂💕)",
+            "🎯 TANTANGAN!\nSaling gambar wajah satu sama lain pake TANGAN KIRI!\n\nTerus kirim hasilnya dan bilang:\n'Ini kamu versi artistik, sayang 🎨😂'",
+            "🎯 TANTANGAN!\nKirim foto selfie paling JELEK kalian!\n\nTerus yang lain harus reply:\n'Tetep ganteng/cantik kok, sayang 🥰'\n\n...sambil nahan ketawa 😂",
+            "🎯 TANTANGAN!\nSekarang, saling bilang 'I Love You' dalam 5 BAHASA BERBEDA!\n\n💡 Tips: Google Translate boleh, yang penting niat 🌍💖",
+            "🎯 TANTANGAN!\nBikin puisi 4 baris tentang satu sama lain!\n\nContoh:\nRoses are red,\nViolets are blue,\nKamu bucin,\nAku juga 🫣💕",
+        ],
+        reactions: ['😤💪', '🤣🎯', '😂✊', '🫣💖']
+    },
+    {
+        category: 'Fakta Lucu Cinta',
+        icon: '🧠',
+        badge: 'bg-blue-100 dark:bg-blue-900/30 text-blue-500 dark:text-blue-300',
+        messages: [
+            "🧠 FAKTA LUCU #1\nOrang yang jatuh cinta otaknya mirip dengan orang yang kecanduan coklat 🍫\n\nJadi Deandra & Aisyah = pecandu coklat tingkat akut 😂💕",
+            "🧠 FAKTA LUCU #2\nPasangan yang sering becanda bareng punya hubungan yang lebih awet! 😂\n\nDeandra & Aisyah: *becanda receh 24/7*\nHubungan mereka: ABADI 💖♾️",
+            "🧠 FAKTA LUCU #3\nKalau memeluk seseorang selama 20 detik, tubuh melepas hormon yang bikin percaya 🤗\n\nDeandra: *peluk Aisyah 20 menit*\nAisyah: 'Kamu ngapain?'\nDeandra: 'Lagi ngisi hormon, sayang' 😂💕",
+            "🧠 FAKTA LUCU #4\nPasangan yang mirip satu sama lain cenderung lebih bahagia!\n\nDeandra & Aisyah:\n- Sama-sama bucin ✅\n- Sama-sama receh ✅\n- Sama-sama nggak bisa jauh ✅\nKesimpulan: PASANGAN TERCOCOK! 💯💖",
+            "🧠 FAKTA LUCU #5\nRata-rata orang jatuh cinta 7 kali sebelum menikah...\n\nDeandra: 'Aku cuma jatuh cinta 1 kali kok'\nAisyah: 'Sama siapa? 👀'\nDeandra: 'Sama kamu... tapi 7 kali sehari 🫣💕'",
+            "🧠 FAKTA LUCU #6\nKupu-kupu di perut saat jatuh cinta itu NYATA secara ilmiah! 🦋\n\nDeandra setiap liat Aisyah:\n*perutnya jadi kebun binatang mini* 🦋🦋🦋😂",
+        ],
+        reactions: ['🤓💡', '😂📚', '🧪💕', '🔬💖']
+    },
+    {
+        category: 'Janji Manis',
+        icon: '💍',
+        badge: 'bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-300',
+        messages: [
+            "💍 JANJI DEANDRA:\n\"Aku janji bakal selalu jadi orang pertama yang bilang 'Selamat Pagi' dan orang terakhir yang bilang 'Selamat Tidur' 🌅🌙\n\n...bahkan kalau aku lagi ngantuk berat 😴💖\"",
+            "💍 JANJI untuk AISYAH:\n\"Aku bakal selalu inget tanggal anniversary kita...\ndan juga inget beli kado! 🎁\n\n...okay mungkin kadang reminder HP yang ingetin, tapi NIATNYA TULUS! 😂💕\"",
+            "💍 JANJI BERDUA:\n\"Kita janji bakal selalu jujur satu sama lain...\n\nKecuali kalau ditanya 'Aku keliatan gendut nggak?'\nJawabannya SELALU: 'Nggak kok, kamu sempurna!' 😂💖\"",
+            "💍 JANJI SELAMANYA:\n\"Deandra & Aisyah janji bakal terus bersama...\nMelewati semua musim 🌸☀️🍂❄️\n\nDan melewati semua drama Korea bareng! 📺💕\"",
+            "💍 JANJI MANIS:\n\"Aku janji nggak bakal pernah tidur dalam keadaan marah...\n\n...jadi kalau berantem, kita HARUS BAIKKAN sebelum tidur!\nKalau nggak, ya begadang bareng aja 😂🌙💖\"",
+            "💍 JANJI ABADI:\n\"Dari Deandra untuk Aisyah:\nAku janji bakal selalu berusaha jadi versi terbaik diriku...\n\nBukan karena aku sempurna, tapi karena kamu pantas dapetin yang terbaik 🥺💖\"",
+        ],
+        reactions: ['🥺💍', '😭💕', '💖✨', '🤝💗']
+    }
+];
+
+let lastSurpriseIndex = -1;
+let lastMessageIndex = -1;
+
+function openSurprise() {
+    const modal = document.getElementById('surprise-modal');
+    const content = document.getElementById('surprise-content');
+    const textEl = document.getElementById('surprise-text');
+    const badgeEl = document.getElementById('surprise-badge');
+    const iconEl = document.getElementById('surprise-icon');
+    const reactionEl = document.getElementById('surprise-reaction');
+
+    if (!modal) return;
+
+    // Pick random category (avoid repeating)
+    let catIndex;
+    do {
+        catIndex = Math.floor(Math.random() * surpriseData.length);
+    } while (catIndex === lastSurpriseIndex && surpriseData.length > 1);
+    lastSurpriseIndex = catIndex;
+
+    const cat = surpriseData[catIndex];
+
+    // Pick random message from category (avoid repeating)
+    let msgIndex;
+    do {
+        msgIndex = Math.floor(Math.random() * cat.messages.length);
+    } while (msgIndex === lastMessageIndex && cat.messages.length > 1);
+    lastMessageIndex = msgIndex;
+
+    // Pick random reaction
+    const reaction = cat.reactions[Math.floor(Math.random() * cat.reactions.length)];
+
+    // Update content
+    if (iconEl) iconEl.textContent = cat.icon;
+    if (badgeEl) {
+        badgeEl.className = `inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-poppins font-semibold mb-4 ${cat.badge}`;
+        badgeEl.textContent = `${cat.icon} ${cat.category}`;
+    }
+    if (textEl) {
+        // Format text with line breaks
+        textEl.innerHTML = cat.messages[msgIndex].replace(/\n/g, '<br>');
+    }
+    if (reactionEl) {
+        const chars = [...reaction];
+        reactionEl.innerHTML = `
+            <span class="surprise-float">👦</span>
+            <span class="surprise-pulse">${chars.join('')}</span>
+            <span class="surprise-float" style="animation-delay: 0.5s;">👧</span>
+        `;
+    }
+
+    // Show modal
+    modal.classList.remove('hidden');
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+
+    // Reset animation
+    if (content) {
+        content.style.opacity = '0';
+        content.style.transform = 'scale(0.75)';
+        requestAnimationFrame(() => {
+            content.style.opacity = '1';
+            content.style.transform = 'scale(1)';
+        });
+    }
+
+    // Spawn floating emojis
+    spawnSurpriseEmojis();
+
+    // Trigger confetti
+    triggerConfetti();
+}
+
+function closeSurprise() {
+    const modal = document.getElementById('surprise-modal');
+    const content = document.getElementById('surprise-content');
+    const emojisContainer = document.getElementById('surprise-emojis');
+
+    if (content) {
+        content.style.opacity = '0';
+        content.style.transform = 'scale(0.75)';
+    }
+
+    setTimeout(() => {
+        if (modal) {
+            modal.classList.remove('show');
+            modal.classList.add('hidden');
+        }
+        document.body.style.overflow = '';
+        if (emojisContainer) emojisContainer.innerHTML = '';
+    }, 300);
+}
+
+function spawnSurpriseEmojis() {
+    const container = document.getElementById('surprise-emojis');
+    if (!container) return;
+    container.innerHTML = '';
+
+    const emojis = ['💖', '💕', '💗', '💝', '🥰', '😘', '🌸', '✨', '⭐', '🦋', '🌹', '💐', '🎀', '🧸', '🍫', '🍬'];
+
+    for (let i = 0; i < 20; i++) {
+        setTimeout(() => {
+            const span = document.createElement('span');
+            span.className = 'surprise-emoji-float';
+            span.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+            span.style.left = Math.random() * 100 + '%';
+            span.style.animationDuration = (Math.random() * 2 + 2) + 's';
+            span.style.animationDelay = (Math.random() * 0.5) + 's';
+            span.style.fontSize = (Math.random() * 16 + 18) + 'px';
+            container.appendChild(span);
+
+            setTimeout(() => span.remove(), 4000);
+        }, i * 150);
+    }
+}
+
+// Close with Escape key
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        const modal = document.getElementById('surprise-modal');
+        if (modal && modal.classList.contains('show')) {
+            closeSurprise();
+        }
+    }
+});
+
+// ──────────────────────────────────────────────
+// �🎵 MINI MUSIC PLAYER
 // ──────────────────────────────────────────────
 let isPlaying = false;
 let audioContext = null;

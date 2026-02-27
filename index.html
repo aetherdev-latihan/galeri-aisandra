@@ -662,7 +662,7 @@
     <!-- 🎁 SURPRISE BUTTON -->
     <!-- ═══════════════════════════════════════════════ -->
     <section class="py-16 px-4 text-center bg-cream/50 dark:bg-dark-bg transition-colors duration-500">
-        <button onclick="triggerConfetti()"
+        <button onclick="openSurprise()"
             class="group relative px-8 py-4 rounded-full bg-gradient-to-r from-pink-400 via-purple-400 to-pink-400 text-white font-poppins font-bold text-lg shadow-xl hover:shadow-2xl hover:scale-110 transition-all active:scale-95 animate-glow">
             <span class="relative z-10">🎁 Klik untuk Kejutan!</span>
             <div
@@ -671,6 +671,64 @@
         </button>
         <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-[200]"></canvas>
     </section>
+
+    <!-- 🎁 SURPRISE MODAL -->
+    <div id="surprise-modal" class="fixed inset-0 z-[150] hidden items-center justify-center">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-md" onclick="closeSurprise()"></div>
+        <!-- Floating emojis background -->
+        <div id="surprise-emojis" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
+        <!-- Modal Content -->
+        <div id="surprise-content"
+            class="relative z-10 mx-4 max-w-md w-full opacity-0 scale-75 transition-all duration-500">
+            <div
+                class="bg-white/90 dark:bg-dark-card/90 backdrop-blur-xl rounded-3xl shadow-2xl border border-pink-200/40 dark:border-purple-500/20 overflow-hidden">
+                <!-- Header with animated gradient -->
+                <div
+                    class="surprise-header bg-gradient-to-r from-pink-400 via-purple-400 to-pink-400 p-6 text-center relative overflow-hidden">
+                    <div class="surprise-sparkles absolute inset-0"></div>
+                    <div class="relative z-10">
+                        <div class="text-5xl mb-2 surprise-bounce" id="surprise-icon">🎁</div>
+                        <h3 class="font-pacifico text-2xl text-white drop-shadow-lg">Kejutan Spesial!</h3>
+                        <p class="font-poppins text-xs text-white/80 mt-1">Deandra 💖 Aisyah</p>
+                    </div>
+                </div>
+                <!-- Surprise body -->
+                <div class="p-6 sm:p-8 text-center">
+                    <!-- Category badge -->
+                    <div id="surprise-badge"
+                        class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-poppins font-semibold mb-4">
+                    </div>
+                    <!-- Main surprise text -->
+                    <div id="surprise-text"
+                        class="font-poppins text-gray-700 dark:text-pink-200 text-base leading-relaxed mb-6 min-h-[80px] flex items-center justify-center">
+                    </div>
+                    <!-- Couple emoji reaction -->
+                    <div id="surprise-reaction" class="text-4xl mb-6 flex items-center justify-center gap-3">
+                        <span class="surprise-float">👦</span>
+                        <span class="surprise-pulse">💕</span>
+                        <span class="surprise-float" style="animation-delay: 0.5s;">👧</span>
+                    </div>
+                    <!-- Action buttons -->
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                        <button onclick="openSurprise()"
+                            class="px-6 py-3 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 text-white font-poppins font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all active:scale-95 text-sm">
+                            🔄 Kejutan Lagi!
+                        </button>
+                        <button onclick="closeSurprise()"
+                            class="px-6 py-3 rounded-full bg-gray-100 dark:bg-dark-accent text-pink-500 dark:text-pink-300 font-poppins font-semibold hover:bg-gray-200 dark:hover:bg-dark-accent/80 hover:scale-105 transition-all active:scale-95 text-sm">
+                            Makasih 🥰
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Close X button -->
+            <button onclick="closeSurprise()"
+                class="absolute -top-2 -right-2 w-10 h-10 rounded-full bg-white dark:bg-dark-card shadow-lg flex items-center justify-center text-pink-500 text-lg hover:scale-110 transition-all border border-pink-200/40 dark:border-purple-500/20">
+                ✕
+            </button>
+        </div>
+    </div>
 
     <!-- ═══════════════════════════════════════════════ -->
     <!-- FOOTER -->
